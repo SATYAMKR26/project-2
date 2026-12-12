@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Logic Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>JS Logic <span>Master</span></h1>
+        <p>JavaScript Problem Solving Dashboard</p>
+    </header>
+
+    <main>
+
+        <!-- Question 1 -->
+        <section class="card">
+            <h2>01. Even Numbers</h2>
+            <p>Display even numbers from 1 to 100.</p>
+
+            <button onclick="showEvenNumbers()">Show Numbers</button>
+
+            <div id="evenResult" class="result">
+                Your result will appear here.
+            </div>
+        </section>
+
+        <!-- Question 2 -->
+        <section class="card">
+            <h2>02. Calculator</h2>
+            <p>Add, subtract, multiply and divide.</p>
+
+            <input type="number" id="num1" placeholder="Enter first number">
+            <input type="number" id="num2" placeholder="Enter second number">
+
+            <select id="operator">
+                <option value="+">Addition (+)</option>
+                <option value="-">Subtraction (-)</option>
+                <option value="*">Multiplication (*)</option>
+                <option value="/">Division (/)</option>
+            </select>
+
+            <button onclick="calculate()">Calculate</button>
+
+            <div id="calculatorResult" class="result">
+                Your result will appear here.
+            </div>
+        </section>
+
+        <!-- Question 3 -->
+        <section class="card">
+            <h2>03. Tax Calculator</h2>
+            <p>Calculate tax according to salary.</p>
+
+            <input type="number" id="salary" placeholder="Enter your salary">
+
+            <button onclick="calculateTax()">Find Tax</button>
+
+            <div id="taxResult" class="result">
+                Your result will appear here.
+            </div>
+        </section>
+
+        <!-- Question 4 -->
+        <section class="card">
+            <h2>04. Digit Product Sum</h2>
+            <p>Find the sum of corresponding digit products.</p>
+
+            <input type="number" id="digit1" placeholder="Enter first number">
+            <input type="number" id="digit2" placeholder="Enter second number">
+
+            <button onclick="calculateDigitSum()">Calculate Sum</button>
+
+            <div id="digitResult" class="result">
+                Your result will appear here.
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 JS Logic Master | Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
